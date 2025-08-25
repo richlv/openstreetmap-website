@@ -316,13 +316,13 @@ lv:
       node:
         title_html: 'Punkta vēsture: %{name}'
       way:
-        title_html: 'Ceļa Vēsture: %{name}'
+        title_html: 'Ceļa vēsture: %{name}'
       relation:
         title_html: 'Relācijas vēsture: %{name}'
   changeset_comments:
     feeds:
       comment:
-        comment: 'Jauni komentāri par autora: %{author} pārmaiņām %{changeset_id}'
+        comment: 'Jauni komentāri par autora: %{author} izmaiņām %{changeset_id}'
         commented_at_by_html: '%{user} atjaunoja %{when} atpakaļ'
       show:
         title_all: Diskusija par izmaiņām OpenStreetMap
@@ -349,7 +349,7 @@ lv:
       created_ago_html: Izveidots %{time_ago}
       closed_ago_html: Slēgts %{time_ago}
       discussion: Diskusija
-      join_discussion: Ieejiet sistēmā lai pievienotos diskusijai
+      join_discussion: Ieejiet sistēmā, lai pievienotos diskusijai
       subscribe: Abonēt
       unsubscribe: Atteikties no abonējuma
       hide_comment: paslēpt
